@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ⚔️ PROJECT XCALIBUR
+# ⚔️ PROJECTXCALIBUR
 
 ### `Building the Future, One Line at a Time.`
 
@@ -14,8 +14,8 @@
 ## 👨‍💻 About Me
 
 ```bash
-Name       : Project Xcalibur
-Role       : Developer & AI Enthusiast
+Name       : ProjectXcalibur
+Role       : Fullstack Developer
 Interests  : AI, Automation, Web Development
 Mindset    : Learn. Build. Innovate.
 Mission    : Turning Ideas Into Reality.
@@ -57,7 +57,7 @@ Coming soon...
 
 *"The future belongs to those who build it."*
 
-⚔️ **PROJECT XCALIBUR** ⚔️
+⚔️ **PROJECTXCALIBUR** ⚔️
 
 </div>
 
